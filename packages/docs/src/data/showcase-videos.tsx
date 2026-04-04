@@ -445,6 +445,30 @@ export const showcaseVideos: ShowcaseVideo[] = [
 			name: 'Jim Raptis',
 		},
 	},
+	{
+		title: 'Eden Stack - AI SaaS Promo Video',
+		type: 'mux_video',
+		muxId: 'Syuw7sWBowmVxU5RMFusEqnDPChlPDRneEbiaZuuWeM',
+		description:
+			'Programmatic promotional video for a full-stack SaaS starter kit. Scenes composed from React components with branded animations and AI-generated voiceover via ElevenLabs.',
+		height: 1080,
+		width: 1920,
+		submittedOn: new Date('04-02-2026'),
+		links: [
+			{
+				type: 'video',
+				url: 'https://pub-fbb2ee1142d54fc6a5757beca0e2568a.r2.dev/promo-16x9.mp4',
+			},
+			{
+				type: 'website',
+				url: 'https://eden-stack.com?utm_source=remotion&utm_medium=showcase&utm_campaign=backlinks',
+			},
+		],
+		author: {
+			url: 'https://github.com/magnusrodseth',
+			name: 'Magnus Rodseth',
+		},
+	},
 	/*
   {
 		title: 'Clippulse - Animated social media videos',
